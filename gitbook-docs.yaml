@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Dầu Công Nghiệp HP
+  structure:
+    - type: space
+      key: daucongnghiephp
+      title: Dầu Công Nghiệp HP
+      path: gioi-thieu
+      default: true
+      content:
+        directory: ./
+        language: vi
