@@ -10,6 +10,8 @@ Dầu nhớt thủy lực ISO VG 32, 46, 68 chính hãng của Castrol Hyspin, E
 
 **Dùng cho:** máy ép nhựa, máy đùn, máy dập, máy công trình (máy xúc, máy ủi), hệ thủy lực công nghiệp.
 
+**Giá:** so sánh giá các hãng theo phuy 200 L và xô 18 L tại [bảng báo giá dầu thủy lực cập nhật hằng tháng](https://daucongnghiephp.com.vn/bao-gia-dau-thuy-luc).
+
 ## Sản phẩm tiêu biểu
 
 | Sản phẩm | Link |

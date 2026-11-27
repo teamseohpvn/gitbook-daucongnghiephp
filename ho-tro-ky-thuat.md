@@ -17,12 +17,16 @@ description: Bài viết kỹ thuật về chọn, sử dụng và bảo trì d�
 * [Hướng dẫn thay dầu thủy lực đúng cách: 8 bước tại xưởng](https://daucongnghiephp.com.vn/ho-tro-ky-thuat/huong-dan-thay-dau-thuy-luc)
 * [Độ sạch dầu thủy lực ISO 4406, NAS 1638](https://daucongnghiephp.com.vn/ho-tro-ky-thuat/do-sach-dau-thuy-luc-iso-4406-nas-1638)
 
+Đã chọn được cấp dầu? Xem [giá dầu thủy lực 32, 46, 68 theo từng hãng](https://daucongnghiephp.com.vn/bao-gia-dau-thuy-luc).
+
 ## Mỡ bôi trơn
 
 * [Mỡ NLGI 00, 0, 1, 2, 3 khác nhau thế nào? Chọn mỡ cho hệ bơm tự động](https://daucongnghiephp.com.vn/ho-tro-ky-thuat/mo-nlgi-00-0-1-he-bom-mo-tu-dong)
 * [Mỡ bôi trơn vòng bi: chọn loại nào, bơm bao nhiêu gam?](https://daucongnghiephp.com.vn/ho-tro-ky-thuat/mo-boi-tron-vong-bi)
 * [Mỡ bôi trơn động cơ điện: chọn loại nào, bơm thế nào?](https://daucongnghiephp.com.vn/ho-tro-ky-thuat/mo-vong-bi-dong-co-dien)
 * [Trộn mỡ bôi trơn được không? Bảng tương thích chất làm đặc](https://daucongnghiephp.com.vn/ho-tro-ky-thuat/tron-mo-boi-tron)
+
+Đã chọn được loại mỡ? Xem [giá mỡ bôi trơn công nghiệp](https://daucongnghiephp.com.vn/bao-gia-mo-boi-tron).
 
 ## Kiểm tra dầu và bảo trì
 

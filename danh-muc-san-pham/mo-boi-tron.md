@@ -10,6 +10,8 @@ Mỡ bôi trơn (mỡ bò) độ đặc NLGI 0–4 của Shell, Sinopec, ENEOS, 
 
 **Dùng cho:** vòng bi, gối đỡ, khớp nối, máy công trình, hệ bơm mỡ tự động.
 
+**Giá:** giá mỡ chênh nhau theo chất làm đặc và độ đặc NLGI. Xem [báo giá mỡ bôi trơn (mỡ bò) theo NLGI](https://daucongnghiephp.com.vn/bao-gia-mo-boi-tron), có giá xô 17 kg và phuy 180 kg.
+
 ## Sản phẩm tiêu biểu
 
 | Sản phẩm | Link |

@@ -26,4 +26,4 @@ Mỡ chịu nhiệt, dầu truyền nhiệt, dầu cắt gọt, dầu rãnh trư
 * **Dầu:** phuy 200–209 L, xô 18–20 L
 * **Mỡ:** phuy 180 kg, xô 16–18 kg
 
-Quy cách cụ thể của từng mã hàng được ghi trong báo giá.
+Quy cách cụ thể của từng mã hàng được ghi trong báo giá. Giá phuy, xô của hai nhóm chủ lực được cập nhật hằng tháng tại [báo giá dầu thủy lực](https://daucongnghiephp.com.vn/bao-gia-dau-thuy-luc) và [báo giá mỡ bôi trơn](https://daucongnghiephp.com.vn/bao-gia-mo-boi-tron).

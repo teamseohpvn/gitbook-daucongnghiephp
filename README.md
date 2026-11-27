@@ -29,6 +29,8 @@ description: >-
 | Dầu bánh răng công nghiệp | Hộp giảm tốc, hộp số công nghiệp | [/dau-banh-rang](https://daucongnghiephp.com.vn/dau-banh-rang) |
 | Dầu máy nén khí | Máy nén khí trục vít, piston | [/dau-may-nen-khi](https://daucongnghiephp.com.vn/dau-may-nen-khi) |
 
+Giá hai nhóm chủ lực là dầu thủy lực và mỡ bò được cập nhật hằng tháng trên website: xem [báo giá dầu thủy lực 68, 46](https://daucongnghiephp.com.vn/bao-gia-dau-thuy-luc) và [bảng giá mỡ bôi trơn theo độ đặc NLGI](https://daucongnghiephp.com.vn/bao-gia-mo-boi-tron).
+
 Các dòng dầu chuyên dụng khác (truyền nhiệt, cắt gọt, rãnh trượt, cách điện…) có ở trang [Dầu chuyên dụng khác](danh-muc-san-pham/dau-chuyen-dung.md).
 
 ## Báo giá nhanh

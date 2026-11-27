@@ -19,6 +19,8 @@ description: Hotline, email, địa chỉ kho và giờ làm việc của Dầu 
 * **Kho Kiến An:** 145 Quán Trữ, P. Kiến An, TP Hải Phòng
 * **Kho Như Quỳnh:** Xã Như Quỳnh, tỉnh Hưng Yên (TT Như Quỳnh cũ). Gọi hotline để được chỉ đường trước khi đến.
 
+Trước khi gọi, bạn có thể xem giá tham khảo tại [báo giá dầu thủy lực](https://daucongnghiephp.com.vn/bao-gia-dau-thuy-luc) và [báo giá mỡ bò](https://daucongnghiephp.com.vn/bao-gia-mo-boi-tron).
+
 Nếu muốn lấy hàng tại kho, vui lòng gọi trước để kho chuẩn bị hàng và chứng từ.
 
 ## Giờ làm việc

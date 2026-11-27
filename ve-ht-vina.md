@@ -30,7 +30,7 @@ HT VINA bán nhiều hãng nên so sánh trung lập. Không có hãng dầu nà
 
 1. **Đọc yêu cầu của máy:** cấp độ nhớt, tiêu chuẩn và phê duyệt ghi trong tài liệu hướng dẫn hoặc trên nhãn máy. Ví dụ, dầu thủy lực cho máy ép nhựa thường yêu cầu loại HM theo ISO 11158 hoặc HLP theo DIN 51524-2.
 2. **Đối chiếu bảng thông số (TDS) của hãng:** độ nhớt ở 40 °C, chỉ số độ nhớt, điểm chớp cháy…
-3. **Đề xuất mã tương đương giữa các hãng** để khách so sánh giá và nguồn hàng.
+3. **Đề xuất mã tương đương giữa các hãng** để khách so sánh giá và nguồn hàng. Giá tham khảo theo từng hãng có ở trang [giá dầu thủy lực](https://daucongnghiephp.com.vn/bao-gia-dau-thuy-luc) và [giá mỡ bò, mỡ bôi trơn](https://daucongnghiephp.com.vn/bao-gia-mo-boi-tron).
 
 Nội dung kỹ thuật trên website được biên soạn và rà soát theo quy trình công khai: [Quy trình biên soạn nội dung](https://daucongnghiephp.com.vn/quy-trinh-bien-tap).
 
